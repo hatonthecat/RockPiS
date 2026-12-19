@@ -175,3 +175,13 @@ Video of htop and cpu info: https://youtu.be/-dD84AaBrh8?feature=shared
 Full Install (videos 4-6) https://www.youtube.com/watch?v=jv35s1LCADI
 
 Part of Playlist https://www.youtube.com/watch?v=dFmKf0A0jK8&list=PLKvMTg3KKwP2Iy7gcRMd1MY0651N_3HQ_ 
+
+12-19-2026 Installing Armbian to test X11 forwarding
+--
+
+https://armbian.com/boards/rockpi-s Installed this as it supported wireless drivers a bit better than DietPi. DietPi recognized the adapter and could see SSIDs, but not connect. Setting up the X11 forwarding can be a little tricky. The Windows/Linux ports have to be open so that it can accept the X11, but there are several steps. Still haven't gotten there yet.
+<img width="803" height="1263" alt="image" src="https://github.com/user-attachments/assets/db8aef11-dcec-4607-900b-3933ac28e843" />
+
+https://unix.stackexchange.com/questions/607936/cant-x11-forward-through-ssh-unable-to-open-x-display
+
+
