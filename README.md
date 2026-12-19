@@ -185,3 +185,10 @@ https://armbian.com/boards/rockpi-s Installed this as it supported wireless driv
 https://unix.stackexchange.com/questions/607936/cant-x11-forward-through-ssh-unable-to-open-x-display
 
 I also installed i3wm and hyprland. which are available via armbian-config. fltk and flwm were installed but didn't load.
+
+https://github.com/user-attachments/assets/2f0bdec9-d976-4805-b014-ec65aa75287d
+
+xinit can be installed instead of lightdm 
+
+"(Optional) If you prefer to skip a login manager and start i3 manually from the console with startx, omit lightdm above, install xinit, and add exec i3 to ~/.xinitrc." (Gemini)
+
