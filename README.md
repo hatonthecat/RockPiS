@@ -184,4 +184,4 @@ https://armbian.com/boards/rockpi-s Installed this as it supported wireless driv
 
 https://unix.stackexchange.com/questions/607936/cant-x11-forward-through-ssh-unable-to-open-x-display
 
-
+I also installed i3wm and hyprland. which are available via armbian-config. fltk and flwm were installed but didn't load.
