@@ -197,7 +197,7 @@ xinit can be installed instead of lightdm
 
 So, actually, the X server doesn't have to be installed on the RockPi S. Only the device receiving the data from the CPU. While I had doubts about this, it's a silly way to think about server and clients. 
 
-It's kind of like how in baseball batters may be on the bases, but are in different positions when their team is pitching. "Who's on First?" A Catcher in the Rye's on First...
+It's kind of like how in baseball batters may be on the bases, but are in different positions when their team is pitching. "[Who's on First](https://en.wikipedia.org/wiki/Who's_on_First%3F)?" A Catcher in the Rye's on First...
 
 The Xserver is on the Client's base, and the Client is the Catcher. The 1st baseman who hits a homerun also passes home base. Too much confusion.There's likely an illustration that makes it simpler to understand.
 
