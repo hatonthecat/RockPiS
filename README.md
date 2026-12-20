@@ -247,7 +247,7 @@ Also, you may get this error: "Missing privilege separation directory: /run/sshd
 
 so it creates a temp file so there's no thread locking or something.
 
-Gemini helped (summaries, not code. I hadn't disabled Search Engine AI in my browser, but you can use the Konami code if you prefer no AI in your browser https://udm14.com/:
+Gemini helped (summaries, not code. I hadn't disabled Search Engine AI in my browser, but you can use the Konami code if you prefer no AI in your browser https://udm14.com/)
 
 "Running glxgears over SSH X11 forwarding requires enabling X11 forwarding on both ends and configuring indirect OpenGL rendering (IGLX), as modern X servers often disable remote 3D acceleration by default.
 
