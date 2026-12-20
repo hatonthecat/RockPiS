@@ -192,3 +192,21 @@ xinit can be installed instead of lightdm
 
 "(Optional) If you prefer to skip a login manager and start i3 manually from the console with startx, omit lightdm above, install xinit, and add exec i3 to ~/.xinitrc." (Gemini)
 
+7:01pm
+--
+
+So, actually, the X server doesn't have to be installed on the RockPi S. Only the device receiving the data from the CPU. While I had doubts about this, it's a silly way to think about server and clients. 
+
+It's kind of like how in baseball batters may be on the bases, but are in different positions when their team is pitching. "Who's on First?" A Catcher in the Rye's on First...
+
+The Xserver is on the Client's base, and the Client is the Catcher. The 1st baseman who hits a homerun also passes home base. Too much confusion.There's likely an illustration that makes it simpler to understand.
+
+https://goteleport.com/blog/x11-forwarding/
+
+"In this model, an X client application can form a connection to an X server to communicate with the X server's devices through graphical primitives. The important thing to remember is that in most scenarios, an X server runs on the user's machine, while an X client runs on the remote machine.
+
+X11 was designed to be network transparent, so that X servers and X clients can communicate over local and remote networks in the same way. This is done by linking an X server to an exposed tcp address rather than the default localhost or unix socket."
+
+So when I install i3, or FLWM, am I really installing the X Client, or if I have Cygwin/Linux on the receiving "server," then what is the base windowing data ("primitives") that is being generated and sent? Apparently Xauth provides the permission. Beyond that, who knows.
+
+https://unix.stackexchange.com/questions/326768/what-x-server-requirements-are-associated-with-x11-forwarding
