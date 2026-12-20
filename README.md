@@ -279,4 +279,11 @@ Also the glxgears window  can be shrunk without using compression to boost fps- 
 
 <img width="450" height="225" alt="Screenshot_20261219_215458" src="https://github.com/user-attachments/assets/a2fe58b9-3a5f-4e28-b739-1877b037699f" />
 
+
+
+https://github.com/user-attachments/assets/adcfc59a-e08a-4225-965a-3b916005986d
+
+
+
+
 May try VirtualGL next
