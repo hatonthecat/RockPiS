@@ -283,6 +283,8 @@ Also the glxgears window  can be shrunk without using compression to boost fps- 
 
 https://github.com/user-attachments/assets/adcfc59a-e08a-4225-965a-3b916005986d
 
+May try VirtualGL next
+
 12-20-2026
 --
 
@@ -290,8 +292,3 @@ The main point of the test was to see whether it could render something similar 
 
 https://github.com/KhronosGroup/VulkanSC-Emulation
 https://www.ab4d.com/SharpEngine/using-vulkan-in-virtual-machine-mesa-llvmpipe.aspx
-
-
-
-
-May try VirtualGL next
