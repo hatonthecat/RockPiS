@@ -234,4 +234,49 @@ If a player serving as the DH is later used on defense, he continues to bat in h
 
 The DH rule was amended prior to the 2022 season to afford additional flexibility to starting pitchers who bat for themselves. Such a player is considered two separate people for the purposes of the DH rule. If the player is replaced as the pitcher, he can continue as the DH, and if the DH is replaced, he can continue as the pitcher (but can no longer bat for himself)." I remember it when the NL pitcher was their own DH. not that that matters.
 
+9:56PM
+--
 
+I got it to work!
+
+<img width="1366" height="768" alt="Screenshot_20261219_214620-1" src="https://github.com/user-attachments/assets/38a0441c-7b54-4ae7-9f2c-5dcfbd692d3e" />
+
+I used sudo nano to edit the ssh and sshd files to enable X11 forwarding. I also had to install OpenSSH as the sshd file was empty. I installed Mesa and Xauth on the RockPi. 
+
+Also, you may get this error: "Missing privilege separation directory: /run/sshd"
+
+so it creates a temp file so there's no thread locking or something.
+
+Gemini helped:
+
+"Running glxgears over SSH X11 forwarding requires enabling X11 forwarding on both ends and configuring indirect OpenGL rendering (IGLX), as modern X servers often disable remote 3D acceleration by default.
+
+1. Basic Setup & Execution
+
+• Install the utility on the remote host. Ensure mesa-utils is installed on the remote Linux machine (sudo apt install mesa-utils on Debian/Ubuntu, or sudo dnf install glx-utils on RHEL/Fedora).
+• Enable X11 forwarding on the server. Verify that /etc/ssh/sshd_config on the remote host contains X11Forwarding yes (and X11UseLocalhost yes), then restart the SSH daemon if you make changes.
+• Run an X server on your local machine. Linux desktop users usually have X11 or Xwayland running automatically, macOS users need XQuartz, and Windows users need an X server like VcXsrv or MobaXterm.
+• Connect with trusted X11 forwarding. OpenGL applications typically require the -Y flag (trusted forwarding) rather than -X to avoid MIT-MAGIC-COOKIE security extension blocks:bash
+ssh -Y username@remote_host
+glxgears
+Use code with caution.
+
+2. Common Troubleshooting Fixes
+
+Because glxgears relies on GLX to pass 3D rendering commands over the network to your local GPU, it frequently fails or freezes without specific adjustments:
+• macOS (XQuartz) black window or Error: couldn't get an RGB, Double-buffered visual. Indirect GLX is disabled by default in modern XQuartz versions. Run this command in your local macOS terminal, then completely restart XQuartz:bash
+defaults write org.macosforge.xquartz.X11 enable_iglx -bool true
+Use code with caution.
+• Linux local Xorg BadValue or GLX context errors. Modern Linux Xorg servers also disable indirect GLX by default. Launch your local X server with the +iglx flag, or force software rendering on the remote host before running glxgears:bash
+LIBGL_ALWAYS_SOFTWARE=1 glxgears
+Use code with caution.
+• NVIDIA driver conflicts on the remote host. If the remote server has proprietary NVIDIA drivers installed, glxgears may try to use NVIDIA's local libGLX instead of Mesa's indirect forwarding library, resulting in frozen gears or GLXUnsupportedPrivateRequest errors. Force Mesa rendering for the session using environment variables:bash
+__GLX_VENDOR_LIBRARY_NAME=mesa LIBGL_ALWAYS_INDIRECT=1 glxgears
+Use code with caution.
+• High-performance 3D alternative. Standard X11 forwarding sends raw OpenGL calls over the network, which is slow for real workloads. For heavy 3D applications, use VirtualGL to render graphics on the remote GPU and stream only the compressed frames to your client."
+
+Also the glxgears window  can be shrunk without using compression to boost fps- (it scales):
+
+<img width="450" height="225" alt="Screenshot_20261219_215458" src="https://github.com/user-attachments/assets/a2fe58b9-3a5f-4e28-b739-1877b037699f" />
+
+May try VirtualGL next
