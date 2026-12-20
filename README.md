@@ -222,7 +222,7 @@ X Pitcher (is what the heavy renderer should be called, not the X Client)
 
 X Catcher (is what should be the X Server) One also receives the display data fast- like triangles from GPUs. So the analogy makes sense. The batter isn't really relevant, unless you count yourself and how often you blink ;)
 
-Designated Hitter Rule
+"Designated Hitter Rule
 Definition
 The designated hitter rule allows teams to use another player to bat in place of the pitcher. Because the pitcher is still part of the team's nine defensive players, the designated hitter -- or "DH" -- does not take the field on defense.
 
@@ -232,6 +232,6 @@ The DH must be selected prior to the game, and that selected hitter must come to
 
 If a player serving as the DH is later used on defense, he continues to bat in his same lineup spot. But for the rest of the game, his team cannot use a DH to bat in place of the pitcher. A team is also barred from using a DH for the rest of the game if the pitcher moves from the mound to another defensive position, a player pinch-hits for any other player and then becomes the pitcher, or the current pitcher pinch-hits or pinch-runs for the DH.
 
-The DH rule was amended prior to the 2022 season to afford additional flexibility to starting pitchers who bat for themselves. Such a player is considered two separate people for the purposes of the DH rule. If the player is replaced as the pitcher, he can continue as the DH, and if the DH is replaced, he can continue as the pitcher (but can no longer bat for himself).
+The DH rule was amended prior to the 2022 season to afford additional flexibility to starting pitchers who bat for themselves. Such a player is considered two separate people for the purposes of the DH rule. If the player is replaced as the pitcher, he can continue as the DH, and if the DH is replaced, he can continue as the pitcher (but can no longer bat for himself)." I remember it when the NL pitcher was their own DH. not that that matters.
 
 
