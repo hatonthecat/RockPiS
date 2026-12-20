@@ -210,3 +210,28 @@ X11 was designed to be network transparent, so that X servers and X clients can 
 So when I install i3, or FLWM, am I really installing the X Client, or if I have Cygwin/Linux on the receiving "server," then what is the base windowing data ("primitives") that is being generated and sent? Apparently Xauth provides the permission. Beyond that, who knows.
 
 https://unix.stackexchange.com/questions/326768/what-x-server-requirements-are-associated-with-x11-forwarding
+
+It'd be far simpler if it used the National League Designated Hitter nomenclature pre-2022:
+https://www.mlb.com/glossary/rules/designated-hitter-rule
+
+A pitcher sends the ball (X display creates graphics). the Catcher receives it. There are three figures in the analogy, so it might be confusing. But The pitcher always throws the ball. The batter always swings (unless they're trying to walk).
+
+The catcher always catches.
+
+X Pitcher (is what the heavy renderer should be called, not the X Client)
+
+X Catcher (is what should be the X Server) One also receives the display data fast- like triangles from GPUs. So the analogy makes sense. The batter isn't really relevant, unless you count yourself and how often you blink ;)
+
+Designated Hitter Rule
+Definition
+The designated hitter rule allows teams to use another player to bat in place of the pitcher. Because the pitcher is still part of the team's nine defensive players, the designated hitter -- or "DH" -- does not take the field on defense.
+
+The rule was adopted by the American League in 1973, while pitchers continued to hit in games played at National League parks. The designated hitter was adopted by the National League as part of the 2022-26 collective bargaining agreement.
+
+The DH must be selected prior to the game, and that selected hitter must come to bat at least one time -- unless the opposing team changes pitchers prior to that point. A team that chooses not to select a DH prior to a game is barred from using a DH for the rest of that game. A player who enters the game in place of the DH -- either as a pinch-hitter or a pinch-runner -- becomes the DH in his team's lineup thereafter.
+
+If a player serving as the DH is later used on defense, he continues to bat in his same lineup spot. But for the rest of the game, his team cannot use a DH to bat in place of the pitcher. A team is also barred from using a DH for the rest of the game if the pitcher moves from the mound to another defensive position, a player pinch-hits for any other player and then becomes the pitcher, or the current pitcher pinch-hits or pinch-runs for the DH.
+
+The DH rule was amended prior to the 2022 season to afford additional flexibility to starting pitchers who bat for themselves. Such a player is considered two separate people for the purposes of the DH rule. If the player is replaced as the pitcher, he can continue as the DH, and if the DH is replaced, he can continue as the pitcher (but can no longer bat for himself).
+
+
