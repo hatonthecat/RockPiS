@@ -283,6 +283,14 @@ Also the glxgears window  can be shrunk without using compression to boost fps- 
 
 https://github.com/user-attachments/assets/adcfc59a-e08a-4225-965a-3b916005986d
 
+12-20-2026
+--
+
+The main point of the test was to see whether it could render something similar to a window manager, since I was curious if the Quark could run Windows 95/XP and render it too. That test, back in June (https://github.com/hatonthecat/Intel-Galileo-board-tests#6-23-2026), was unsucessful because I was barely able to get a Debian spin to boot the board. Downloading repositories from links that haven't bitrot is entirely a different undertaking. But I haven't estimated the difference between a lightweight window manager like i3 and the amount of memory and cpu cycles it takes to run GLX gears. I am guessing the gears uses a little more, but not 100% sure.. It's probably running a lot more of a specific type of shader, whereas the 2D rendering seems to have various size polygons. I suppose another test could be to test Vulkan, or at least a subset, although the point of the test was to run a smooth window manager, even if little more than a higher res block text, rather than GPU intensive support.
+
+https://github.com/KhronosGroup/VulkanSC-Emulation
+https://www.ab4d.com/SharpEngine/using-vulkan-in-virtual-machine-mesa-llvmpipe.aspx
+
 
 
 
