@@ -292,3 +292,13 @@ The main point of the test was to see whether it could render something similar 
 
 https://github.com/KhronosGroup/VulkanSC-Emulation
 https://www.ab4d.com/SharpEngine/using-vulkan-in-virtual-machine-mesa-llvmpipe.aspx
+
+12-22-2026
+--
+Ensure running OpenSSH 10.0+ or disable ObscureKeystrokeTiming from OpenSSH 9.5-9.9 because it will decrease the speed of X11 forwarding. I got 5x the speed of glxgears today after updating to OpenSSH 10.2 on the RockPi S, or it detected the X11 from the recent session 2 days ago and took effect on the first try, but I added it to the config file anyways. Before it was 2-3fps, and on the default window it was now 17fps. Shrinking it further scaled to 49fps.
+
+https://www.serice.net/ObscureKeystrokeTiming.html Thanks to @RobLandley for that. https://mstdn.jp/@landley/117346928248177655
+
+<img width="732" height="334" alt="glxgears after updating ssh config" src="https://github.com/user-attachments/assets/78593c3f-2ca3-4d8d-a721-9eb1bb22e0f0" />
+
+<img width="1030" height="614" alt="image" src="https://github.com/user-attachments/assets/dda8f7a8-7b44-44d3-85f5-72664acdbf19" />
