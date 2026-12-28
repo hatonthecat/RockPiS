@@ -302,3 +302,15 @@ https://www.serice.net/ObscureKeystrokeTiming.html Thanks to @RobLandley for tha
 <img width="732" height="334" alt="glxgears after updating ssh config" src="https://github.com/user-attachments/assets/78593c3f-2ca3-4d8d-a721-9eb1bb22e0f0" />
 
 <img width="1030" height="614" alt="image" src="https://github.com/user-attachments/assets/dda8f7a8-7b44-44d3-85f5-72664acdbf19" />
+
+12-28-2026
+--
+
+glmark2 installed and tested with OpenSSH 10.2
+
+Avg fps: 3-5
+
+https://github.com/user-attachments/assets/f147c04a-2a97-40d0-b237-1bf920b3b2d0
+
+There is also a 60fps version in lower resolution in the attachments, but it's blurry because my i3 2350m's QuickSync h.264 encoder is a little slow to render 60fps (it can, but it sometimes crashes while recording 3D render or video playback too)
+
