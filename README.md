@@ -314,3 +314,53 @@ https://github.com/user-attachments/assets/f147c04a-2a97-40d0-b237-1bf920b3b2d0
 
 There is also a 60fps version in lower resolution in the attachments, but it's blurry because my i3 2350m's QuickSync h.264 encoder is a little slow to render 60fps (it can, but it sometimes crashes while recording 3D render or video playback too)
 
+12-30-2026 Xorg, Xeyes, Geany & Abiword
+--
+
+It's also possible to run interactive programs that require a mouse, and while I'ven't been able to load a window manager such as i3, or FLWM, I was able to run individual X programs other than GLXgears and glmark2.
+
+I installed FLWM but got an error when I tried to load x, so I forgot I needed X.org too. But there was an error when that tried to load, even though it claimed a window manager session was already running. So it's possible it installed but wasn't forwarding it properly.
+
+Xeyes and Geany were the first to react to my mouse input _within_ the window (this excludes the window resizing which I had already completed on previous 3D tests).
+
+Geany loaded nicely, and I was able to save a document to the microSD, which also stored the ArmbianOS on the RockPiS. It's an 8GB drive, with around 4.6GB left (this is after installing X.org, flwm, Geany and AbiWord, which use very little space (less than 300MB in all.
+
+Abiword also ran well (3.0+), and uses around 20MB of RAM. I was able to push the limits of the program by creating page breaks- holding it down worked until page 760 or so, then I had to press it manually til I reached 1000, then stopped trying to add more, but copy and pasted full page text to see how much more RAM it used (around 3MB for several pages, although I can't imagine how much several hundred pages of copy pasting will use). You can also run multiple windows and programs, by pressing New Tab in the Terminal and logging in again (although there might be another way to do that too). I also tried to connect a USB hub to the single USB port on the RockPi, to see if it would recognize my mouse (because I also had a USB wifi adapter which I believed would download packages faster than via SSH through my host PC), and unfortunately did not see any input or device recognition, although it would power the light on the optical mouse. So controlling the programs only seems to work from the SSH window (this is possibly a security measure and likely there is a way to enable dual inputs, or the mouse wasn't recognized if it is not plug and play ready after bootup)
+
+In all, it makes efficient use of the 256MB RAM, with plenty of headroom. I am hesitant to try heavier programs like LibreOffice, which I don't think would be a good pair with this, nor would a modern browser. It is possible, to run something like Netsurf quite easily, I reckon. Even larger browsers could even stream video, but you can also use something like GTKpipeviewer for that.
+
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-17-51 445" src="https://github.com/user-attachments/assets/a7ef96f8-c7bb-4a6f-be77-dd0d4b9eb55e" />
+
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-17-18 568" src="https://github.com/user-attachments/assets/f2305b22-269a-4675-a359-5f6de238ea29" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-46-20 170" src="https://github.com/user-attachments/assets/a6b0bae1-6ffa-4316-ae0a-e00683e266ec" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-47-08 361" src="https://github.com/user-attachments/assets/0c3545c2-df0b-4847-80bf-b0e3157323f2" />
+
+Geany uses only around 5MB of RAM (although this is at a minimum):
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-48-27 683" src="https://github.com/user-attachments/assets/a2477191-1bc9-44c9-84a0-14810e5bd3af" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-50-26 748" src="https://github.com/user-attachments/assets/5fead2c3-2b6d-472f-b80c-db056ab761b5" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-51-10 913" src="https://github.com/user-attachments/assets/fd720e0d-eb5c-45bc-a2c0-7911d482835f" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-53-42 995" src="https://github.com/user-attachments/assets/bc0bf251-ad86-4a6b-8302-b2df50e44fdd" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 02-54-14 379" src="https://github.com/user-attachments/assets/2826f7a0-f7b5-4dc6-97c5-2c21dc224e85" />
+
+
+(just a system info of the host screenshot)
+
+<img width="1366" height="768" alt="Screenshot 2026-12-26 22-13-48 981" src="https://github.com/user-attachments/assets/31d2aa23-ca45-49ac-9ddf-a081eff927ec" />
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 03-45-38 784" src="https://github.com/user-attachments/assets/a07f1941-7544-4c00-909f-c7d4c83fad0c" />
+
+Actual usage at 1000 pages plus text was around 132MB/215MB (I imagine 41MB of RAM is reserved for features such as video memory, which curiously is around the same amount needed by some newer VirtualBox emulators), but this amount was reserved even before X.org was installed. Possible Rockchip firmware, or VideoCore IV-like binary blob?
+
+
+
+
+
