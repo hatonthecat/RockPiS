@@ -360,6 +360,15 @@ Geany uses only around 5MB of RAM (although this is at a minimum):
 
 Actual usage at 1000 pages plus text was around 132MB/215MB (I imagine 41MB of RAM is reserved for features such as video memory, which curiously is around the same amount needed by some newer VirtualBox emulators), but this amount was reserved even before X.org was installed. Possible Rockchip firmware, or VideoCore IV-like binary blob?
 
+X.org errors:
+
+this is the actual error I get when I try to start X
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 03-55-43 398" src="https://github.com/user-attachments/assets/c8de3c37-ea42-4136-ae66-59ba250dd5a3" />
+
+This is assuming it will boot flwm or something, but rather than installing a login manager, such as lightDM, or even GNOME DM, I might just set this aside because it's not a priority. I might return to it at a later time. Since I already have a window manager on the host, it already is a virtual screen which allows resizing even to full screen, such as AbiWord, without any slowdowns in performance. There is also software that can render it on the host PC, rather than the client (RockPi), such as VirtualGL, but this does not appear to be necessary on the bandwidth sufficient LAN I am using: https://virtualgl.org/About/Background. Armbian-config also allows an option to install i3 and other desktop environments, but the smallest packages- i3 and xfce minimal, required around 400MB-500MB of disc space, and there were errors when it tried to reach the repositories. So I might just postpone that until I find a solution. Since the RockChip processor is a quad core- it could be utilized for various other programs, like a server, and of course doesn't need a GUI. But it's an interesting test that I think doesn't get enough examination- perhaps these kinds of tests can help chipmakers like RISC-V SBCs from guestimating what kind of apps can run in 128M of RAM...That said, a smaller, older custom kernel might be better optimized for something like Abiword- it's likely the Armbian OS has a lot of other drivers that aren't needed, but the fact that it could find my LAN and Wifi adapter made it a little easier to run. I am also confident AbiWord could run on less than 128MB with a few optimizations- it is likely it only reached 133MB because of additional packages in Armbian that weren't strictly needed- plus 1000 page files can be split into 2 or 3 files :)
+
+
 
 
 
