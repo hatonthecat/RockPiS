@@ -383,6 +383,11 @@ I was able to get Falkon, Epiphany and QuteBrowser to load, along with Dillo, al
 
 <img width="1366" height="768" alt="Screenshot 2026-12-30 05-21-36 964" src="https://github.com/user-attachments/assets/e5c9bde1-f31e-44b0-8f25-bf796ce5b812" />
 
+xterm news /talks
+--
 
+https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color
+
+https://news.ycombinator.com/item?id=51118740
 
 
