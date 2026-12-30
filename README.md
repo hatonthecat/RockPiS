@@ -388,6 +388,8 @@ xterm news /talks
 
 https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color
 
+
+
 https://news.ycombinator.com/item?id=51118740
 
 TUI/lightweight gui login managers
@@ -400,3 +402,7 @@ https://git.sr.ht/~kennylevinsen/greetd
 greetd is a minimal and flexible login manager daemon that makes no assumptions about what you want to launch.
 
 Use gtkgreet to launch sway if you want a fully graphical session, or use agreety to launch a shell if you want a drop-in replacement for agetty(8) and login(1)."
+
+My Hoopsnake report using VTE: https://hoopsnake.rya.nc/r/K2tgbdnn99PQ/ (partially redacted)
+
+https://www.linuxfromscratch.org/blfs/view/svn/gnome/vte.html
