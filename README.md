@@ -376,7 +376,12 @@ To confirm SysVinit runs with far less RAM- some quotes are around 80MB-140MB le
 https://people.debian.org/~stapelberg/2013/06/09/systemd-bloat.html
 
 
+Browsers
+--
 
+I was able to get Falkon, Epiphany and QuteBrowser to load, along with Dillo, although the latter supports http only unless you run the additional scripts. Most are too memory intensive, even though they do not reach the 200MB level of usage with swap space.
+
+<img width="1366" height="768" alt="Screenshot 2026-12-30 05-21-36 964" src="https://github.com/user-attachments/assets/e5c9bde1-f31e-44b0-8f25-bf796ce5b812" />
 
 
 
