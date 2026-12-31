@@ -406,3 +406,16 @@ Use gtkgreet to launch sway if you want a fully graphical session, or use agreet
 My Hoopsnake report using VTE: https://hoopsnake.rya.nc/r/K2tgbdnn99PQ/ (partially redacted)
 
 https://www.linuxfromscratch.org/blfs/view/svn/gnome/vte.html
+
+fvwm1, 2 & 3
+--
+
+ fvwm-1.24r https://github.com/fvwmorg/fvwm1  https://en.wikipedia.org/wiki/FVWM 1.24
+
+ "Many Linux distributions, as a result, distributed both fvwm-1.24r and later releases of FVWM as separate programs. As of 2009, fvwm-1.24r still compiles and runs on a modern Linux system without any problems. A small number of users continue to use the older FVWM release. In late 1998 the office of FVWM maintainer was abolished and a group of volunteers conducted further development." Added as a placeholder to test varius X window managers that do not support OpenGL (SSE2/SIMD instructions- for Galileo board, or if SIMD is to be used for other instructions)
+
+https://github.com/fvwmorg/fvwm
+
+ https://github.com/fvwmorg/fvwm3 
+  
+ 
